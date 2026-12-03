@@ -1,0 +1,13 @@
+{
+  "$schema": "https://www.flowlauncher.com/schemas/plugin.schema.json",
+  "ID": "e4a17c62-0b5f-4d8a-9c31-7f2b6a94d1e5",
+  "ActionKeywords": ["kc"],
+  "Name": "kepcoder",
+  "Description": "Encode, decode, hash and verify: Base64, Hex, Base58, URL, Morse, MD5, SHA, JWT and more",
+  "Author": "kepenal",
+  "Version": "2.0.0",
+  "Language": "csharp",
+  "Website": "https://github.com/kepenal/Flow.Launcher.Plugin.kepcoder",
+  "IcoPath": "Images/icon.png",
+  "ExecuteFileName": "Flow.Launcher.Plugin.Kepcoder.dll"
+}

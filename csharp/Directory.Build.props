@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <FlowApp Condition="'$(FlowApp)' == ''">$(LOCALAPPDATA)\FlowLauncher\app-2.1.4</FlowApp>
+  </PropertyGroup>
+</Project>
