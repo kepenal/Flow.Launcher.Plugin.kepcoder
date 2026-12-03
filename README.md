@@ -53,9 +53,19 @@ The keyword is changed with Flow's own "Action keyword" button on the same page.
 - `decimal` means UTF-8 byte values (`ş` → `197 159`).
 - Secrets you type may remain in Flow Launcher's query history and logs.
 
-## Build and install
+## Install
 
-Requires the .NET 9 SDK and Flow Launcher 2.1.4. For another version, set the `FlowApp` path in `csharp/Directory.Build.props`.
+In Flow Launcher, type:
+
+```
+pm install https://github.com/kepenal/Flow.Launcher.Plugin.kepcoder/releases/latest/download/Flow.Launcher.Plugin.kepcoder.zip
+```
+
+Or download the zip from [Releases](https://github.com/kepenal/Flow.Launcher.Plugin.kepcoder/releases) and unpack it into `%APPDATA%\FlowLauncher\Plugins\kepcoder`.
+
+## Build from source
+
+Requires the .NET 9 SDK. Built and tested for Flow Launcher 2.1.4.
 
 ```powershell
 dotnet test csharp/Kepcoder.Tests
@@ -65,4 +75,4 @@ dotnet test csharp/Kepcoder.Tests
 dotnet build csharp/Kepcoder -c Release
 ```
 
-Close Flow Launcher, copy the contents of `csharp/Kepcoder/bin/Release/net9.0-windows` to `%APPDATA%\FlowLauncher\Plugins\kepcoder`, then start it again.
+Close Flow Launcher, copy the contents of `csharp/Kepcoder/bin/Release/net9.0-windows10.0.19041.0` to `%APPDATA%\FlowLauncher\Plugins\kepcoder`, then start it again.

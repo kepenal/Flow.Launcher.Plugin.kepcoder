@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net9.0-windows</TargetFramework>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
     <UseWPF>true</UseWPF>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -11,9 +11,6 @@
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.1" />
     <ProjectReference Include="..\Kepcoder\Kepcoder.csproj" />
-    <Reference Include="Flow.Launcher.Plugin">
-      <HintPath>$(FlowApp)\Flow.Launcher.Plugin.dll</HintPath>
-    </Reference>
     <None Include="golden.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

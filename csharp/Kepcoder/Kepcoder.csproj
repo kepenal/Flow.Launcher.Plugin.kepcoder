@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net9.0-windows</TargetFramework>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
     <UseWPF>true</UseWPF>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -11,10 +11,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="BouncyCastle.Cryptography" Version="2.6.2" />
-    <Reference Include="Flow.Launcher.Plugin">
-      <HintPath>$(FlowApp)\Flow.Launcher.Plugin.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
+    <PackageReference Include="Flow.Launcher.Plugin" Version="5.3.2" />
     <None Include="plugin.json;Images\icon.png" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

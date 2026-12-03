@@ -53,9 +53,19 @@ Anahtar kelime aynı sayfadaki Flow'un "Action keyword" düğmesinden değiştir
 - `decimal`, UTF-8 bayt değerleridir (`ş` → `197 159`).
 - Yazdığın gizli anahtarlar Flow Launcher'ın sorgu geçmişinde ve loglarında kalabilir.
 
-## Derleme ve kurulum
+## Kurulum
 
-.NET 9 SDK ve Flow Launcher 2.1.4 gerekir. Başka sürüm için `csharp/Directory.Build.props` içindeki `FlowApp` yolunu değiştir.
+Flow Launcher'a şunu yaz:
+
+```
+pm install https://github.com/kepenal/Flow.Launcher.Plugin.kepcoder/releases/latest/download/Flow.Launcher.Plugin.kepcoder.zip
+```
+
+Ya da zip dosyasını [Releases](https://github.com/kepenal/Flow.Launcher.Plugin.kepcoder/releases) sayfasından indirip `%APPDATA%\FlowLauncher\Plugins\kepcoder` klasörüne çıkar.
+
+## Kaynaktan derleme
+
+.NET 9 SDK gerekir. Flow Launcher 2.1.4 için derlenip test edildi.
 
 ```powershell
 dotnet test csharp/Kepcoder.Tests
@@ -65,4 +75,4 @@ dotnet test csharp/Kepcoder.Tests
 dotnet build csharp/Kepcoder -c Release
 ```
 
-Flow Launcher'ı kapat, `csharp/Kepcoder/bin/Release/net9.0-windows` içeriğini `%APPDATA%\FlowLauncher\Plugins\kepcoder` klasörüne kopyala ve yeniden başlat.
+Flow Launcher'ı kapat, `csharp/Kepcoder/bin/Release/net9.0-windows10.0.19041.0` içeriğini `%APPDATA%\FlowLauncher\Plugins\kepcoder` klasörüne kopyala ve yeniden başlat.
